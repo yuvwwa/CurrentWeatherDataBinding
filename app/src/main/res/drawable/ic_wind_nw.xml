@@ -1,0 +1,9 @@
+<!-- пример ic_wind_se.xml -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp" android:height="32dp"
+    android:viewportWidth="32" android:viewportHeight="32">
+    <group android:pivotX="16" android:pivotY="16" android:rotation="315">
+        <path android:fillColor="#555555"
+            android:pathData="M16,4 L22,20 L16,17 L10,20 Z" />
+    </group>
+</vector>

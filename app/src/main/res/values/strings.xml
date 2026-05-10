@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">WeatherApp</string>
+    <string name="api_key">6e25ddb4c85a0e2c442c49ae5ee43f65</string>
+</resources>
